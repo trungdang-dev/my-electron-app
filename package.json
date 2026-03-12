@@ -1,0 +1,19 @@
+{
+  "name": "my-electron-app",
+  "version": "1.0.0",
+  "main": "build/main.js",
+  "scripts": {
+    "build": "tsc && chmod 755 build/*",
+    "start": "electron .",
+    "dev": "npm run build && npm run start"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^25.4.0",
+    "electron": "^41.0.0",
+    "typescript": "^5.9.3"
+  }
+}
